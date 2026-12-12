@@ -2273,6 +2273,7 @@ SpeakStoneSoundLengths_Pack_TheWarWithin = {
     ["83125_description.ogg"] = 26.47,
     ["83126_completion.ogg"] = 5.50,
     ["83126_description.ogg"] = 19.20,
+    ["83126_progress.ogg"] = 2.31,
     ["83127_completion.ogg"] = 6.27,
     ["83127_description.ogg"] = 10.89,
     ["83128_completion.ogg"] = 7.24,
