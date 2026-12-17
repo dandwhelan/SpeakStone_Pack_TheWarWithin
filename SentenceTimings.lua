@@ -3796,6 +3796,7 @@ local T = {
 ["90880_description"]="36,76,120,137",
 ["90883_completion"]="29",
 ["90883_description"]="34",
+["90883_description_npc244643"]="49",
 ["90892_completion"]="23",
 ["90892_description"]="50,78",
 ["90897_description"]="54,90,99",
